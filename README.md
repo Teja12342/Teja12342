@@ -1,4 +1,4 @@
-[![MasterHead](https://i.pinimg.com/originals/bc/64/ec/bc64eca2ac244d7886d5da39ebcf13a7.gif)
+![MasterHead](https://i.pinimg.com/originals/bc/64/ec/bc64eca2ac244d7886d5da39ebcf13a7.gif)
 <h1 align="center">Hi 👋, I'm Challa Divya Teja Naga Venkata Prasad</h1>
 <h3 align="center">Data Analyst | SQL • Python • Power BI | Turning Data into Business Insights</h3>
 
@@ -83,6 +83,3 @@
 
 ---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Teja12342&show_icons=true&locale=en&layout=compact" alt="Teja12342" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Teja12342&show_icons=true&locale=en" alt="Teja12342" /></p>
